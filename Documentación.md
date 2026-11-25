@@ -48,8 +48,8 @@ El sistema **Ministerio de Trámites Absurdos** está desarrollado en ANSI C par
 ### Resumen del Proyecto
 | Campo | Estimado | Real |
 | :--- | :--- | :--- |
-| Proyecto | Ministerio de Trámites Absurdos (C) | |
-| Lenguaje y archivos | C (`ministerio.h`, `ministerio.c`, `main.c` / código fuente) | |
+| Proyecto | Ministerio de Trámites Absurdos (C) |10min |
+| Lenguaje y archivos | C (`ministerio.h`, `ministerio.c`, `main.c` / código fuente) |5:00 |
 | Tamaño (LDC) | ~290 LDC | 290 LDC |
 | Tiempo total | 6 horas | 6 horas  |
 
@@ -57,7 +57,7 @@ El sistema **Ministerio de Trámites Absurdos** está desarrollado en ANSI C par
 ### Registro de Tiempos por Fase
 | Fase PSP | Actividades | Tiempo est. (min) | Tiempo real (min) |
 | :--- | :--- | :--- | :--- |
-| Planeación | Revisión de requisitos, diseño de estructuras y funciones |10min | |
+| Planeación | Revisión de requisitos, diseño de estructuras y funciones |10min | 30min|
 | Diseño | Definición de `struct`/`enum`, fórmula de puntuación y formato binario |20 min |10min |
 | Codificación | Implementación del menú, lógica de negocio, memoria y archivos | 3 hr|4:30 h |
 | Pruebas | Pruebas de consistencia, entradas inválidas y persistencia | 1:30|2 hr |
