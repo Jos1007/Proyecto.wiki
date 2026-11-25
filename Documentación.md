@@ -50,18 +50,18 @@ El sistema **Ministerio de Trámites Absurdos** está desarrollado en ANSI C par
 | :--- | :--- | :--- |
 | Proyecto | Ministerio de Trámites Absurdos (C) | |
 | Lenguaje y archivos | C (`ministerio.h`, `ministerio.c`, `main.c` / código fuente) | |
-| Tamaño (LDC) | ~290 LDC | ___ LDC |
-| Tiempo total | ___ min | ___ min |
-| Defectos inyectados / removidos | ___ / ___ | ___ / ___ |
+| Tamaño (LDC) | ~290 LDC | 290 LDC |
+| Tiempo total | 6 horas | 6 horas  |
+
 
 ### Registro de Tiempos por Fase
 | Fase PSP | Actividades | Tiempo est. (min) | Tiempo real (min) |
 | :--- | :--- | :--- | :--- |
-| Planeación | Revisión de requisitos, diseño de estructuras y funciones | | |
-| Diseño | Definición de `struct`/`enum`, fórmula de puntuación y formato binario | | |
-| Codificación | Implementación del menú, lógica de negocio, memoria y archivos | | |
-| Pruebas | Pruebas de consistencia, entradas inválidas y persistencia | | |
-| Postmortem | Revisión de métricas, retrospectiva y documentación en wiki | | |
+| Planeación | Revisión de requisitos, diseño de estructuras y funciones |10min | |
+| Diseño | Definición de `struct`/`enum`, fórmula de puntuación y formato binario |20 min | |
+| Codificación | Implementación del menú, lógica de negocio, memoria y archivos | 3 hr| |
+| Pruebas | Pruebas de consistencia, entradas inválidas y persistencia | 1:30| |
+| Postmortem | Revisión de métricas, retrospectiva y documentación en wiki |1:30 | |
 
 ### Registro de Defectos
 | ID | Fase inyección | Fase remoción | Tipo | Descripción y solución |
