@@ -58,10 +58,10 @@ El sistema **Ministerio de Trámites Absurdos** está desarrollado en ANSI C par
 | Fase PSP | Actividades | Tiempo est. (min) | Tiempo real (min) |
 | :--- | :--- | :--- | :--- |
 | Planeación | Revisión de requisitos, diseño de estructuras y funciones |10min | |
-| Diseño | Definición de `struct`/`enum`, fórmula de puntuación y formato binario |20 min | |
-| Codificación | Implementación del menú, lógica de negocio, memoria y archivos | 3 hr| |
-| Pruebas | Pruebas de consistencia, entradas inválidas y persistencia | 1:30| |
-| Postmortem | Revisión de métricas, retrospectiva y documentación en wiki |1:30 | |
+| Diseño | Definición de `struct`/`enum`, fórmula de puntuación y formato binario |20 min |10min |
+| Codificación | Implementación del menú, lógica de negocio, memoria y archivos | 3 hr|4:30 h |
+| Pruebas | Pruebas de consistencia, entradas inválidas y persistencia | 1:30|2 hr |
+| Postmortem | Revisión de métricas, retrospectiva y documentación en wiki |1:30 |1 hr |
 
 ### Registro de Defectos
 | ID | Fase inyección | Fase remoción | Tipo | Descripción y solución |
